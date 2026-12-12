@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fujimitsu.github.io/furugi-site/sitemap.xml
