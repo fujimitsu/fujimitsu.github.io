@@ -6,4 +6,6 @@ GitHub Pages のユーザーサイト。`https://fujimitsu.github.io/` の直下
 - `robots.txt`: 検索エンジン用。`furugi-site` の `sitemap.xml` の場所を知らせる (ドメイン直下でないと効かない)
 - `google0406af394a3e628e.html`: Google Search Console の所有権確認用。確認後も消さない (消すと確認が外れる)
 - `index.html`: トップに来た人を古着相場チェッカーの紹介ページ (`/furugi-site/`) へ移動させる
+  - Google の検索結果に出るサイト名 (WebSite の構造化データ・`og:site_name`) と favicon は、ドメイン単位でこのページの分が使われる (サブディレクトリの `/furugi-site/` 側の設定は使われない)
+- `favicon.png`: 検索結果とブラウザのタブに出るアイコン (アプリアイコンを 192px に縮小。Google は正方形で 48px より大きいものを推奨)
 - アプリの紹介ページ・QR 振り分けページ本体は `furugi-site` リポジトリ
