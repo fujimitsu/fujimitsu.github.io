@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://fujimitsu.github.io/furugi-site/sitemap.xml
+Sitemap: https://fujimitsu.github.io/tobata-furugi/sitemap.xml
